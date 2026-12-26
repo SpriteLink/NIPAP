@@ -80,6 +80,6 @@ requires = [
   # here) and then once without a virtualenv using the one from the system.
   # There two runs produce different outputs (wich they shouldn't) causing a
   # diff and the package utils to b0rk out.
-  "docutils==0.20.1"
+  "docutils==0.23.1"
 ]
 build-backend = "setuptools.build_meta"
